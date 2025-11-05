@@ -1,0 +1,22 @@
+# Virtual Environments
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Data files
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated images
+shelf_layout.png
+
+# Environment variables
+.env
+
+# Database client project files
+*.sqbpro
